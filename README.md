@@ -1,8 +1,8 @@
 # PHP-College
-A php repository for my college project.
+A php repository for my college project. <br>
 
-Name: Mayank Nirwan
-Class: BCA 6 Morning
-ERP: 0231BCA058
-Subject : Web Programming (PHP)
+<b>Name :</b> Mayank Nirwan <br>
+<b>Class:</b> BCA 6 Morning<br>
+<b>ERP:</b> 0231BCA058 <br>
+<b>Subject :</b> Web Programming (PHP) <br>
 
